@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://joswebtech.netlify.app/sitemap.xml
